@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion • Travel • Fitness</title>
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #0e0e0e;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+        nav {
+            width: 100%;
+            padding: 20px 50px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        nav h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #ff69b4;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #eee;
+            font-weight: 400;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff69b4;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background: url('https://images.pexels.com/photos/346751/pexels-photo-346751.jpeg') center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 60px;
+            font-weight: 700;
+            text-shadow: 0 0 20px #000;
+        }
+
+        /* SECTION */
+        section {
+            padding: 90px 50px;
+        }
+
+        .title {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: #ff69b4;
+            text-align: center;
+        }
+
+        .desc {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 50px;
+            color: #ccc;
+        }
+
+        /* CARDS */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.05);
+            padding: 20px;
+            border-radius: 18px;
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.12);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px;
+            font-size: 24px;
+            color: #fff;
+        }
+
+        .card p {
+            color: #ccc;
+            font-size: 15px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255,255,255,0.05);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h1>FTF World</h1>
+        <div>
+            <a href="#fashion">Fashion</a>
+            <a href="#travel">Travel</a>
+            <a href="#fitness">Fitness</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h2>Fashion • Travel • Fitness</h2>
+    </div>
+
+    <!-- FASHION -->
+    <section id="fashion">
+        <h1 class="title">Fashion</h1>
+        <p class="desc">Explore the latest style trends & outfits.</p>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg">
+                <h3>Street Style</h3>
+                <p>Bold looks for every day wear.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/794062/pexels-photo-794062.jpeg">
+                <h3>Modern Aesthetic</h3>
+                <p>Minimalist, clean, and stunning.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/214574/pexels-photo-214574.jpeg">
+                <h3>Classic Luxury</h3>
+                <p>Timeless fashion that never fades.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAVEL -->
+    <section id="travel">
+        <h1 class="title">Travel</h1>
+        <p class="desc">Discover beautiful destinations around the world.</p>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg">
+                <h3>Mountain Escape</h3>
+                <p>Find peace in breathtaking views.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/21014/pexels-photo.jpg">
+                <h3>Beach Vibes</h3>
+                <p>Relax and enjoy nature's beauty.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/3013547/pexels-photo-3013547.jpeg">
+                <h3>City Lights</h3>
+                <p>Explore the world’s most vibrant cities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FITNESS -->
+    <section id="fitness">
+        <h1 class="title">Fitness</h1>
+        <p class="desc">Get strong. Stay healthy. Live better.</p>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/841131/pexels-photo-841131.jpeg">
+                <h3>Gym Workout</h3>
+                <p>Build your dream physique.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/999309/pexels-photo-999309.jpeg">
+                <h3>Yoga Mindfulness</h3>
+                <p>Balance your mind and body.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1552249/pexels-photo-1552249.jpeg">
+                <h3>Outdoor Running</h3>
+                <p>Boost energy and stay active.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Fashion • Travel • Fitness — Designed by Chandani ✨
+    </footer>
+
+</body>
+</html>
